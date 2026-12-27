@@ -1,0 +1,142 @@
+[
+  {
+    "parts": [
+      {
+        "image": "/images/shower.svg",
+        "label": "شاور"
+      },
+      {
+        "image": "/images/water.svg",
+        "label": "ماء"
+      }
+    ],
+    "answer": "شاورما",
+    "hint": "أكلة شرقية ملفوفة"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/duck.svg",
+        "label": "بط"
+      },
+      {
+        "image": "/images/ice.svg",
+        "label": "يخ"
+      }
+    ],
+    "answer": "بطيخ",
+    "hint": "فاكهة صيفية حمراء من الداخل"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/poison.svg",
+        "label": "سم"
+      },
+      {
+        "image": "/images/kiss.svg",
+        "label": "بوسة"
+      }
+    ],
+    "answer": "سمبوسة",
+    "hint": "مثلثة ومشهورة في رمضان"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/coffee.svg",
+        "label": "بن"
+      },
+      {
+        "image": "/images/hammer.svg",
+        "label": "دق"
+      }
+    ],
+    "answer": "بندق",
+    "hint": "نوع من المكسرات"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/eye.svg",
+        "label": "عين"
+      },
+      {
+        "image": "/images/camel.svg",
+        "label": "جمل"
+      }
+    ],
+    "answer": "عين الجمل",
+    "hint": "اسم آخر للجوز"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/tongue.svg",
+        "label": "لسان"
+      },
+      {
+        "image": "/images/bird.svg",
+        "label": "عصفور"
+      }
+    ],
+    "answer": "لسان العصفور",
+    "hint": "نوع من المعكرونة يُطبخ في الشوربة"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/horse.svg",
+        "label": "فرس"
+      },
+      {
+        "image": "/images/river.svg",
+        "label": "نهر"
+      }
+    ],
+    "answer": "فرس النهر",
+    "hint": "حيوان ضخم يحب الماء"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/star.svg",
+        "label": "نجم"
+      },
+      {
+        "image": "/images/sea.svg",
+        "label": "بحر"
+      }
+    ],
+    "answer": "نجم البحر",
+    "hint": "كائن بحري له أذرع"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/house.svg",
+        "label": "بيت"
+      },
+      {
+        "image": "/images/hair.svg",
+        "label": "شعر"
+      }
+    ],
+    "answer": "بيت شعر",
+    "hint": "يكتبه الشعراء، أو يسكنه البدو"
+  },
+  {
+    "parts": [
+      {
+        "image": "/images/ball.svg",
+        "label": "كرة"
+      },
+      {
+        "image": "/images/foot.svg",
+        "label": "قدم"
+      }
+    ],
+    "answer": "كرة القدم",
+    "hint": "الرياضة الأكثر شعبية"
+  }
+]

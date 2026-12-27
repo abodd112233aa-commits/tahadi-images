@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-cream font-sans text-ink antialiased; }
+
+@layer components {
+  .card { @apply rounded-3xl border border-black/5 bg-white shadow-soft; }
+  .btn { @apply rounded-2xl font-black text-white shadow-soft transition active:scale-95 disabled:opacity-40 disabled:active:scale-100; }
+}
+
+.ringing { animation: ring 0.9s ease-in-out infinite; }
+@keyframes ring { 50% { transform: scale(1.04); } }
+.shake { animation: shake 0.45s; }
+@keyframes shake { 20%, 60% { transform: translateX(-10px); } 40%, 80% { transform: translateX(10px); } }
+
+/* خلفية الشاشات: كريمي مع نقاط خفيفة وإضاءة خضراء وذهبية في الزوايا */
+.stage {
+  background-color: #FDFBF7;
+  background-image:
+    radial-gradient(circle at 100% 0, rgba(27,142,99,.16), transparent 34%),
+    radial-gradient(circle at 0 100%, rgba(217,164,65,.20), transparent 36%),
+    radial-gradient(rgba(31,59,54,.07) 1px, transparent 1.5px);
+  background-size: auto, auto, 1.5rem 1.5rem;
+}
+.topbar { background: linear-gradient(120deg, #22a374, #1B8E63 45%, #116646); border-bottom: .3rem solid #D9A441; }
+@layer components {
+  /* أزرار بارزة تنخفض عند الضغط */
+  .btn { box-shadow: inset 0 -0.3rem 0 rgba(0,0,0,.18), 0 .6rem 1.2rem rgba(31,59,54,.16); }
+}
+.live-dot { width: .7rem; height: .7rem; border-radius: 99px; background: currentColor; animation: live 1.4s ease-in-out infinite; }
+@keyframes live { 50% { opacity: .25; } }
+.pop { animation: pop .35s ease-out; }
+@keyframes pop { from { transform: scale(.85); } }
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; } }
+.glow { animation: glow 1s ease-in-out infinite; outline: .5rem solid rgba(217,164,65,.9); outline-offset: 2rem; }
+@keyframes glow { 50% { outline-color: rgba(217,164,65,.15); } }
